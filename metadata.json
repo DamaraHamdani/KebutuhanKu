@@ -1,0 +1,6 @@
+{
+  "name": "KebutuhanKu",
+  "description": "Semua Kebutuhan, Satu Tujuan. Website bisnis ritel modern KebutuhanKu untuk kebutuhan sehari-hari, produk rumah tangga, makanan dan minuman, serta perawatan pribadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
